@@ -1,0 +1,118 @@
+/* --- src/css/cadastro.css --- */
+/* Estilos específicos para a página de cadastro.html */
+
+.containerCadastro {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3rem 0;
+}
+
+.cartaoCadastro {
+    background-color: var(--corSuperficie);
+    padding: 2.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px S20px var(--corSombra);
+    width: 100%;
+    max-width: 550px;
+    /* Maior para caber mais campos */
+    text-align: center;
+    border: 1px solid var(--corBorda);
+    transition: background-color 0.3s, border 0.3s;
+}
+
+.cartaoCadastro h2 {
+    margin-bottom: 0.5rem;
+    font-size: 1.8rem;
+}
+
+.cartaoCadastro p {
+    color: var(--corTextoSecundario);
+    margin-bottom: 2rem;
+}
+
+#formularioCadastro {
+    text-align: left;
+}
+
+.campoFormulario {
+    margin-bottom: 1rem;
+}
+
+.campoFormulario label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.campoFormulario input {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid var(--corBorda);
+    border-radius: 8px;
+    background-color: var(--corFundo);
+    color: var(--corTexto);
+    font-family: 'Poppins', sans-serif;
+    transition: border-color 0.3s, background-color 0.3s;
+}
+
+.campoFormulario input:focus {
+    outline: none;
+    border-color: var(--corPrimaria);
+}
+
+/* Campos de endereço que serão preenchidos pela API */
+.campoFormulario input[readonly] {
+    background-color: var(--corFundo);
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+/* Agrupador para colocar campos lado a lado */
+.grupoCampos {
+    display: flex;
+    gap: 1rem;
+}
+
+.grupoCampos .campoFormulario {
+    width: 100%;
+    /* Faz com que ambos os campos dividam o espaço */
+}
+
+.tituloSessao {
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid var(--corBorda);
+    padding-bottom: 0.5rem;
+    text-align: left;
+    font-size: 1rem;
+    text-transform: uppercase;
+    color: var(--corPrimaria);
+}
+
+
+.botaoCadastro {
+    width: 100%;
+    padding: 0.8rem;
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-top: 1.5rem;
+}
+
+.linkLogin {
+    margin-top: 2rem;
+    border-top: 1px solid var(--corBorda);
+    padding-top: 1.5rem;
+    font-size: 0.9rem;
+}
+
+.linkLogin a {
+    color: var(--corPrimaria);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.linkLogin a:hover {
+    text-decoration: underline;
+}

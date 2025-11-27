@@ -1,0 +1,43 @@
+/* --- src/css/index.css --- */
+/* Este arquivo contém estilos específicos para a página index.html */
+
+/* Seção de Herói (Apresentação Principal) */
+.secaoHeroi {
+    background-color: var(--corSuperficie);
+    color: var(--corTexto);
+    text-align: center;
+    padding: 6rem 0;
+    /* Espaçamento interno generoso */
+    display: flex;
+    align-items: center;
+    min-height: 70vh;
+    /* Ocupa uma boa parte da altura da tela */
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.tituloPrincipal {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+    color: var(--corPrimaria);
+}
+
+.subtitulo {
+    font-size: 1.1rem;
+    max-width: 600px;
+    /* Limita a largura para melhor legibilidade */
+    margin: 0 auto 2.5rem auto;
+    /* Centraliza o parágrafo */
+    color: var(--corTextoSecundario);
+}
+
+/* Estilo específico para o botão principal da página */
+.botaoPrincipal {
+    padding: 1rem 2.5rem;
+    font-size: 1.2rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 15px var(--corSombra);
+}

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Jornada Dourada</title>
+
+    <!-- Importação de Fontes e Ícones -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+    <!-- Nossos Arquivos CSS -->
+    <link rel="stylesheet" href="src/css/style.css">
+    <link rel="stylesheet" href="src/css/login.css">
+</head>
+
+<body data-theme="light">
+
+    <header id="cabecalhoPrincipal">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="https://placehold.co/150x50/f39c12/ffffff?text=JornadaDourada" alt="Logo Jornada Dourada">
+            </a>
+            <div class="acoesUsuario">
+                <button id="botaoAlternarTema" title="Alternar tema">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="conteudoPrincipal">
+        <div class="containerLogin">
+            <div class="cartaoLogin">
+                <h2>Acesse sua Conta</h2>
+                <p>Pronto para continuar sua jornada?</p>
+                <form id="formularioLogin">
+                    <div class="campoFormulario">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" placeholder="seu.email@exemplo.com" required>
+                    </div>
+                    <div class="campoFormulario">
+                        <label for="senha">Senha</label>
+                        <input type="password" id="senha" name="senha" placeholder="Sua senha" required>
+                    </div>
+                    <div class="opcoesFormulario">
+                        <div class="campoCheckbox">
+                            <input type="checkbox" id="lembrar" name="lembrar">
+                            <label for="lembrar">Lembrar-me</label>
+                        </div>
+                        <a href="esqueci-senha.html" class="linkEsqueciSenha">Esqueci minha senha</a>
+                    </div>
+                    <button type="submit" class="botao botaoLogin">Entrar</button>
+                </form>
+                <div class="linkCadastro">
+                    <p>Ainda não tem uma conta? <a href="cadastro.html">Cadastre-se</a></p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="src/js/main.js"></script>
+    <script src="src/js/auth.js"></script>
+</body>
+
+</html>

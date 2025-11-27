@@ -1,0 +1,109 @@
+/* --- src/css/login.css --- */
+/* Estilos específicos para a página de login.html */
+
+.containerLogin {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 80px);
+    /* Ocupa a altura da tela, descontando o cabeçalho */
+    padding: 2rem 0;
+}
+
+.cartaoLogin {
+    background-color: var(--corSuperficie);
+    padding: 2.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px var(--corSombra);
+    width: 100%;
+    max-width: 400px;
+    /* Define uma largura máxima para o formulário */
+    text-align: center;
+    border: 1px solid var(--corBorda);
+    transition: background-color 0.3s, border 0.3s;
+}
+
+.cartaoLogin h2 {
+    margin-bottom: 0.5rem;
+    font-size: 1.8rem;
+}
+
+.cartaoLogin p {
+    color: var(--corTextoSecundario);
+    margin-bottom: 2rem;
+}
+
+#formularioLogin {
+    text-align: left;
+}
+
+.campoFormulario {
+    margin-bottom: 1.5rem;
+}
+
+.campoFormulario label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.campoFormulario input {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid var(--corBorda);
+    border-radius: 8px;
+    background-color: var(--corFundo);
+    color: var(--corTexto);
+    font-family: 'Poppins', sans-serif;
+    transition: border-color 0.3s, background-color 0.3s;
+}
+
+.campoFormulario input:focus {
+    outline: none;
+    border-color: var(--corPrimaria);
+}
+
+.opcoesFormulario {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    font-size: 0.9rem;
+}
+
+.campoCheckbox {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.campoCheckbox input {
+    width: auto;
+}
+
+.linkEsqueciSenha,
+.linkCadastro a {
+    color: var(--corPrimaria);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.linkEsqueciSenha:hover,
+.linkCadastro a:hover {
+    text-decoration: underline;
+}
+
+.botaoLogin {
+    width: 100%;
+    padding: 0.8rem;
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.linkCadastro {
+    margin-top: 2rem;
+    border-top: 1px solid var(--corBorda);
+    padding-top: 1.5rem;
+    font-size: 0.9rem;
+}

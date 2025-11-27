@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro - Jornada Dourada</title>
+
+    <!-- Importação de Fontes e Ícones -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+    <!-- Nossos Arquivos CSS -->
+    <link rel="stylesheet" href="src/css/style.css">
+    <link rel="stylesheet" href="src/css/cadastro.css">
+</head>
+
+<body data-theme="light">
+
+    <header id="cabecalhoPrincipal">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="https://placehold.co/150x50/f39c12/ffffff?text=JornadaDourada" alt="Logo Jornada Dourada">
+            </a>
+            <div class="acoesUsuario">
+                <button id="botaoAlternarTema" title="Alternar tema">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="conteudoPrincipal">
+        <div class="containerCadastro">
+            <div class="cartaoCadastro">
+                <h2>Crie sua Conta</h2>
+                <p>Junte-se a nós e comece a desbravar Mato Grosso!</p>
+                <form id="formularioCadastro">
+                    <!-- Dados Pessoais -->
+                    <div class="campoFormulario">
+                        <label for="nomeCompleto">Nome Completo</label>
+                        <input type="text" id="nomeCompleto" name="nomeCompleto" placeholder="Seu nome completo"
+                            required>
+                    </div>
+                    <div class="campoFormulario">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" placeholder="seu.email@exemplo.com" required>
+                    </div>
+                    <div class="grupoCampos">
+                        <div class="campoFormulario">
+                            <label for="senha">Senha</label>
+                            <input type="password" id="senha" name="senha" placeholder="Crie uma senha forte" required>
+                        </div>
+                        <div class="campoFormulario">
+                            <label for="confirmarSenha">Confirmar Senha</label>
+                            <input type="password" id="confirmarSenha" name="confirmarSenha"
+                                placeholder="Repita a senha" required>
+                        </div>
+                    </div>
+
+                    <!-- Endereço com ViaCEP -->
+                    <h3 class="tituloSessao">Endereço</h3>
+                    <div class="campoFormulario">
+                        <label for="cep">CEP</label>
+                        <input type="text" id="cep" name="cep" placeholder="Apenas números" required maxlength="8">
+                    </div>
+                    <div class="campoFormulario">
+                        <label for="logradouro">Rua / Logradouro</label>
+                        <input type="text" id="logradouro" name="logradouro" readonly>
+                    </div>
+                    <div class="grupoCampos">
+                        <div class="campoFormulario">
+                            <label for="bairro">Bairro</label>
+                            <input type="text" id="bairro" name="bairro" readonly>
+                        </div>
+                        <div class="campoFormulario">
+                            <label for="numero">Número</label>
+                            <input type="text" id="numero" name="numero" required>
+                        </div>
+                    </div>
+                    <div class="grupoCampos">
+                        <div class="campoFormulario">
+                            <label for="cidade">Cidade</label>
+                            <input type="text" id="cidade" name="cidade" readonly>
+                        </div>
+                        <div class="campoFormulario">
+                            <label for="estado">Estado</label>
+                            <input type="text" id="estado" name="estado" readonly>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="botao botaoCadastro">Cadastrar</button>
+                </form>
+                <div class="linkLogin">
+                    <p>Já possui uma conta? <a href="login.html">Faça Login</a></p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="src/js/main.js"></script>
+    <script src="src/js/viacep.js"></script>
+    <script src="src/js/auth.js"></script>
+</body>
+
+</html>
